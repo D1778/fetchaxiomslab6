@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*Because Tailwind CSS builds your styles from these 3 directives, and any default boilerplate CSS (like margins, fonts, etc.) can conflict with Tailwind’s utility-first system.*/
